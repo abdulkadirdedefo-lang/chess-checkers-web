@@ -44,7 +44,7 @@ export default function Landing() {
           Est. at your own table
         </p>
         <h1 className="font-display text-5xl md:text-6xl font-semibold tracking-tight">
-          The Study
+          GLOBAL CHESS
         </h1>
         <p className="font-display italic text-parchment/50 mt-3 text-lg">
           Two rooms. Choose a board.
